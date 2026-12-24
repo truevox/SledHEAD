@@ -19,13 +19,13 @@ Your goal is to master the mountain, **optimize runs for speed and tricks**, and
 
 ## Worldbuilding & Setting Canon (No-Ski-Boom Timeline)
 
-**Canon direction — 2026-12-20 (fictional alternate history).** The game takes place in an unspecified year: strong late-1990s vibes (early board culture, arcades, zines and tapes) coexist with deliberately anachronistic 2020s technology. USB-C, the EVison truck, drones, 3D printers and modern streaming remain welcome. Do not date the present or require a technology downgrade.
+**Canon direction — 2026-12-20 (fictional alternate history).** The game takes place in an unspecified year: strong late-1990s vibes (early board culture, arcades, print zines and VHS trick reels) coexist with deliberately anachronistic 2020s technology. USB-C, the EVison truck, drones, 3D printers and modern streaming remain welcome. Do not date the present or require a technology downgrade.
 
 - **No post-war ski boom:** Alpine skiing existed before WWII, but fell out of fashion after '45 because of its association with a dictator who made it his obsession after the '36 Games. Personal hill sledding remained the winter cultural default. In this fictional timeline, Axis alpine forces used skis while Allied winter scouts used heavy tactical toboggans; returning veterans popularized sled runs rather than ski resorts.
 - **The standing-sled era:** SledBoarding (snowboarding) emerged in the 1970s but stalled without the wide-slope resorts and lift infrastructure that skiing would otherwise have produced. Part of the player's journey is to help Jake pioneer proper SledBoarding venues and popularize the sport alongside traditional seated sledding.
-- **Raw Debumont:** The starter peak is a fresh, undeveloped mountain with zero inherited ski lifts or gondolas; the player builds it into a sledding mountain. Existing descriptions of groomed trails, resort facilities and lifts describe possible built-out states or legacy design language, not starting infrastructure. This clarification does not select any lift design.
+- **Raw Debutmont:** The starter peak is a fresh, undeveloped mountain with zero inherited ski lifts or gondolas; the player builds it into a sledding mountain. Existing descriptions of groomed trails, resort facilities and lifts describe possible built-out states or legacy design language, not starting infrastructure. This clarification does not select any lift design.
 - **Show, don't explain:** Only surface the divergence where needed to explain why skiers are absent or rare. Prefer optional relic discovery and character reflection; no opening exposition dump. The two planned beats are Minnie's illustrated circa-1938 ski badge and Marbee's later reflection on Grandpa's wartime toboggan service. They are fictional worldbuilding, not real-world history.
-- **Distinct NPCs:** Jake is the retired 1970s SledBoarding pioneer, trick philosopher and carpenter/mountain builder. He has no canonized surname; the real-world namesake is inspiration, not a decision to use his full name. Winter Shaman Bromley is the separate weather mystic, wearing eccentric pre-war ski relics others avoid; he is not the SledBoarding master.
+- **Distinct NPCs:** Jake is the quiet, retired 1970s SledBoarding pioneer, trick philosopher and carpenter/mountain builder. He has no canonized surname; the real-world namesake is inspiration, not a decision to use his full name. Winter Shaman Bromley is the separate weather mystic, wearing eccentric pre-war ski relics others avoid; he is not the SledBoarding master.
 - **Future terminology audit only:** Track accidental legacy references such as High-Speed Ski Lifts, Ski patrol (candidate: Sled Patrol), Sandrunner Skis (candidate: Sandrunner Skids), Runners / Skis / Rails, the EVison tow-eye “fits ski-tow”, and inherited lift shacks in Lockpicking. Review README, 1.0_README, game strings and assets too. Preserve Minnie's lost ski badge and Bromley's vintage ski gear; review Pabst's Ski Poles as a likely intentional relic, not an automatic rename. Do not scrub existing references during this additive capture.
 
 Tracking: [setting and relics #38](https://github.com/truevox/SledHEAD/issues/38), [Jake's progression arc #40](https://github.com/truevox/SledHEAD/issues/40), [terminology audit #41](https://github.com/truevox/SledHEAD/issues/41).
@@ -324,15 +324,15 @@ Performing tricks during downhill runs boosts **viewer engagement, increasing ca
 
 ### Uphill Infrastructure & Lift Options (Open Design Discussion)
 
-**Starting condition is canon; lift selection is not.** Debumont has zero existing lifts or gondolas. The uphill stamina/climb and exploration loop remains central, so evaluate each option's effect on walking, wildlife photography, discovery, gear weight, economy, access and repeat laps before selecting infrastructure or unlock timing.
+**Starting condition is canon; lift selection is not.** Debutmont has zero existing lifts or gondolas. The uphill stamina/climb and exploration loop remains central, so evaluate each option's effect on walking, wildlife photography, discovery, gear weight, economy, access and repeat laps before selecting infrastructure or unlock timing.
 
 | Candidate (not a specification) | Potential role / tradeoff to evaluate |
 |---|---|
 | Seated clip-line tow | Standardized nose-ring tow hook; seated low/mid-mountain access, potentially preserving upper-mountain climbs. |
-| Wooden cleat sled conveyor | Hauls sleds uphill; walking alongside is a possible variant; consider low/mid-mountain use. |
+| Wooden cleat sled conveyor | Hauls sleds uphill on slatted return belts; walking alongside is a possible variant; consider low/mid-mountain use and preserving upper-mountain climbs. |
 | Tracked snow-cat / Bombardier-style snowbus | Hauls sled trailers up switchback roads; flexible access without fixed lift towers. |
-| Coaster-style chain-lift trough | Jake & Steve custom-weld a seated return track for continuous laps; test effect on stamina and progression. |
-| Detachable rack-equipped egg gondolas or pulsed aerial baskets | Larger-scale sled hauling with room for gear; evaluate loading, capacity, cost and terrain. |
+| Coaster-style chain-lift trough | Jake & Steve custom-weld a heated guide trough that riders steer into for continuous seated laps; test effect on stamina and progression. |
+| Detachable rack-equipped fiberglass egg gondolas or pulsed aerial baskets | Larger-scale sled hauling with room for gear; evaluate loading, capacity, cost and terrain. |
 | Cog railway / funicular | Larger-scale rail-based mountain transport; evaluate footprint and access. |
 | Later dedicated board lifts | Standing surface tows or chairlifts paired with wider terrain parks; enable the player to build proper SledBoarding venues with Jake. |
 
