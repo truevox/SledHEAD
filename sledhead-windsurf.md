@@ -15,12 +15,12 @@
 
 ## 🏗️ Folder & File Structure
 - Per-mountain logic belongs in `/mountains/`, e.g.:
-  - `mountains/debumont.js`
+  - `mountains/debutmont.js`
   - `mountains/bitstreambluffs.js`
 - Animal definitions are stored per-mountain:
-  - `animals-debumont.js`, `animals-bitstreambluffs.js`, etc.
+  - `animals-debutmont.js`, `animals-bitstreambluffs.js`, etc.
 - Cryptid definitions are stored similarly:
-  - `cryptids-debumont.js`, etc.
+  - `cryptids-debutmont.js`, etc.
   - Each mountain should define ~2 active + 1 fossil cryptid, but flexibility is allowed.
 - Debug/fallback animals go in their own dedicated file:
   - `animals-debug.js`
@@ -106,7 +106,7 @@
 - Commits follow **Gitmoji-style**, e.g.:
 
   ```
-  ✨ Feature: Add cryptid scanner to Debumont
+  ✨ Feature: Add cryptid scanner to Debutmont
   ```
 
   With body:
